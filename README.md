@@ -2,6 +2,10 @@
 
 A voice-first invoice workspace with a React frontend and a FastAPI backend. It supports English and Hinglish voice commands, invoice row editing, payment status, and CSV export. SQLite and deterministic parsing work locally without an API key; Gemini parsing is optional.
 
+## Demo
+
+[View the short visual walkthrough](demo-walkthrough.gif).
+
 ## Run locally
 
 Use two terminals from the project directory.
