@@ -4,7 +4,8 @@ A voice-first invoice workspace with a React frontend and a FastAPI backend. It 
 
 ## Demo
 
-[View the short visual walkthrough](demo-walkthrough.gif).
+- [Live app demo video](awaazsheet-demo.mov) (under one minute)
+- [Visual walkthrough](demo-walkthrough.gif)
 
 ## Run locally
 
