@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+backend/awaaz_ledger.db
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
